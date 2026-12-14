@@ -5,6 +5,9 @@ import TrustedBy from "./components/TrustedBy.jsx";
 import Services from "./components/Services.jsx";
 import OurWork from "./components/OurWork.jsx";
 import Team from "./components/Team.jsx";
+import ContactUs from "./components/ContactUs.jsx";
+import {Toaster} from "react-hot-toast";
+import Footer from "./components/Footer.jsx";
 
 const App = () => {
 
@@ -12,12 +15,15 @@ const App = () => {
 
   return (
       <div className='dark:bg-black relative'>
-      <Navbar theme = {theme } setTheme = {setTheme} />
+          <Toaster/>
+          <Navbar theme = {theme } setTheme = {setTheme} />
           <Hero/>
           <TrustedBy/>
-      <Services/>
+          <Services/>
           <OurWork/>
           <Team/>
+          <ContactUs/>
+          <Footer theme = {theme} />
       </div>
   )
 }
